@@ -27,4 +27,8 @@ Then to insert into the table
 db.submissions.insert({name: "Wow!", type: "Data?!" })
 ```
 
-Note that the `submissions` collection gets created automatically by inserting something into it. 
+Note that the `submissions` collection gets created automatically by inserting something into it. <br>
+Now let's look at it!
+```bash
+db.usercollection.find().pretty()
+```
