@@ -23,12 +23,17 @@ use oob
 ```
 
 Then to insert into the table
-```bash
-db.submissions.insert({name: "Wow!", type: "Data?!" })
+```
+db.submissions.insert({name: "Meow" })
 ```
 
 Note that the `submissions` collection gets created automatically by inserting something into it. <br>
 Now let's look at it!
-```bash
+```
 db.usercollection.find().pretty()
+```
+
+Let's update the entry
+```
+db.submissions.updateOne({name: "Meow"}, { $set: {name: "Woof"} })
 ```
