@@ -16,8 +16,12 @@ You can then go to the site via
 ```bash
 heroku open
 ```
-
 (This is a thing? " Ensure that at least one instance of the app is running"?)
 ```bash
 heroku ps:scale web=1
+```
+## Logging
+To see the logs (as they are updated)... 
+```bash
+heroku logs --tail
 ```
