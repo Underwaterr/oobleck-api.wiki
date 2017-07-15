@@ -16,9 +16,13 @@ With the MongoDB service running in a different tab, interface with it via comma
 ```bash
 mongo
 ```
+To view the list of databases
+```
+show dbs
+```
 
-To switch to / create a table
-```bash
+To switch to / create a database
+```
 use oob
 ```
 
