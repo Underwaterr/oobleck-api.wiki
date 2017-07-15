@@ -26,6 +26,11 @@ To switch to / create a database
 use oob
 ```
 
+To view the collections in the current database
+```
+show collections
+```
+
 Then to insert into the table
 ```
 db.submissions.insert({name: "Meow" })
