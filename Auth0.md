@@ -5,7 +5,7 @@ https://scotch.io/tutorials/building-and-securing-a-modern-backend-api
 We don't want to store the Client ID & secret in GitHub, so instead we'll add them as environment variables on Heroku.<br>
 https://devcenter.heroku.com/articles/config-vars
 
-To access an environment variable in Node, use process.env
+To access an environment variable in Node, use `process.env`
 ```javascript
 const aws = require('aws-sdk')
 
