@@ -18,7 +18,7 @@ gulp.task('consolidate-common-css', function () {
 })
 ```
 ## Run Sequence
-Until Gulp 4, this lets you run things sequentially
+Until Gulp 4, this lets you run tasks sequentially
 ```javascript
 gulp.task('build', function() {
    runSequence('first-thing', ['second-parallel-1', 'second-parallel-2'], 'last-thing')
