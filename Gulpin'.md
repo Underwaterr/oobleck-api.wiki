@@ -1,7 +1,7 @@
 This helps me, conceptually:
 https://ilikekillnerds.com/2014/07/copying-files-from-one-folder-to-another-in-gulp-js/
 
-These are useful:<br>
+These are useful for Gulp:<br>
 `var merge = require('merge-stream')`<br>
 `var runSequence = require('run-sequence')`
 
@@ -14,5 +14,11 @@ gulp.task('consolidate-common-css', function () {
          .pipe(whatever())
    })
    return merge(tasks)
+})
+```
+## Run Sequence
+```javascript
+gulp.task('build', function() {
+   runSequence('first-thing', ['second-parallel-1', 'second-parallel-2'], 'last-thing')
 })
 ```
