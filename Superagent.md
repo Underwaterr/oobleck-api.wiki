@@ -1,0 +1,1 @@
+When sending 'post' to auth, remember to include `'https://'`, otherwise it'll look like it's sending a `GET` and it'll be real confusing D:
