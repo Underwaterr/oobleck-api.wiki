@@ -6,6 +6,7 @@ These are useful for Gulp:<br>
 `var runSequence = require('run-sequence')`
 
 ## Merge
+When a Gulp task has multiple subtasks, but you still wanna return them all! 
 ```javascript
 gulp.task('consolidate-common-css', function () {
    var tasks = []
@@ -17,6 +18,7 @@ gulp.task('consolidate-common-css', function () {
 })
 ```
 ## Run Sequence
+Until Gulp 4, this lets you run things sequentially
 ```javascript
 gulp.task('build', function() {
    runSequence('first-thing', ['second-parallel-1', 'second-parallel-2'], 'last-thing')
