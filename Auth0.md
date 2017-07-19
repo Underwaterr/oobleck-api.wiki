@@ -1,7 +1,14 @@
+## Config Vars
 We don't want to store the Client ID & secret in GitHub, so instead we'll add them as environment variables on Heroku.
 
 https://devcenter.heroku.com/articles/config-vars
 
-This is safe I thiiiink
+To access an environment variable in Node, use process.env
+```javascript
+const aws = require('aws-sdk')
 
-https://stackoverflow.com/questions/24592990/are-herokus-environmental-variables-a-secure-way-to-store-sensitive-data
+let s3 = new aws.S3({
+  accessKeyId: process.env.S3_KEY,
+  secretAccessKey: process.env.S3_SECRET
+})
+```
