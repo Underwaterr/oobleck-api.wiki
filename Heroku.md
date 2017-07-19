@@ -12,6 +12,10 @@ A git remote, called heroku, is created with the current git repo, so to push:
 ```bash
 git push heroku master
 ```
+If the Heroku app is already created, but it's not a remote in the git repo:
+```bash
+heroku git:remote -a [heroku app name]
+```
 You can then go to the site via
 ```bash
 heroku open
