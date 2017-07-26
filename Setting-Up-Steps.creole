@@ -1,4 +1,4 @@
-## Everything I've Done!
+## Everything I've Done! ##
 **Environment Setup**
 Install NodeJS, Git, etc… 
 
