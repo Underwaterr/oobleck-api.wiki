@@ -13,7 +13,8 @@ Check that it is installed:
 heroku -h
 ```
 
-Make the directory & move into it
+Make the directory & move into it<br>
+(Deets on bash operators like `&&` [here](https://stackoverflow.com/a/5130889))
 ```bash
 mkdir oob && cd oob
 ```
