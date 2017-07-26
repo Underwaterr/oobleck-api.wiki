@@ -28,7 +28,7 @@ Make a `.gitignore` file and write to it
 ```bash
 echo ".DS_Store" >> .gitignore
 ```
-
+(While you're at it, add `node_modules/`, too
 Make this readme, too! 
 ```bash
 touch README.md
