@@ -53,4 +53,15 @@ Initialize the project with a `package.json` file, via NPM
 ```bash
 npm init
 ```
-
+## `package.json` Scripts
+Edit `package.json` to get sweet 'start' and 'test' methods:
+```json
+"scripts": {
+  "start": "node index.js",
+  "test": "faucet ./test/"
+}
+```
+Now you have an easy, consistent way to start (or test) your apps:
+```bash
+npm start
+```
