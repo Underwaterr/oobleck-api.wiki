@@ -24,11 +24,12 @@ git init
 ```
 
 Deal with .DS_Store >:( <br>
-Make a `.gitignore` file and write to it
+Make a `.gitignore` file and write to it <br>
+(While you're at it, add `node_modules/`, too)
 ```bash
 echo ".DS_Store" >> .gitignore
 ```
-(While you're at it, add `node_modules/`, too
+
 Make this readme, too! 
 ```bash
 touch README.md
