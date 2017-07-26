@@ -15,7 +15,7 @@ heroku -h
 
 Make the directory & move into it
 ```bash
-mkdir oob; cd oob
+mkdir oob && cd oob
 ```
 
 Initialize git project
