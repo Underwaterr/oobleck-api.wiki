@@ -24,7 +24,7 @@ Initialize git project
 git init
 ```
 
-Deal with .DS_Store >:( <br>
+Deal with .DS_Store 😤 <br>
 Make a `.gitignore` file and write to it <br>
 (While you're at it, add `node_modules/`, too)
 ```bash
