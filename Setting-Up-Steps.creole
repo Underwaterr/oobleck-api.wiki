@@ -53,6 +53,7 @@ Initialize the project with a `package.json` file, via NPM
 ```bash
 npm init
 ```
+
 ## `package.json` Scripts
 Edit `package.json` to get sweet 'start' and 'test' methods:
 ```json
